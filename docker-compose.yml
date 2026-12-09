@@ -6,9 +6,9 @@ services:
 
     environment:
       MYSQL_DATABASE: employee_db
-      MYSQL_USER: employee
-      MYSQL_PASSWORD: employee123
-      MYSQL_ROOT_PASSWORD: root123
+      MYSQL_USER: ${MYSQL_USER}
+      MYSQL_PASSWORD: ${MYSQL_PASSWORD}
+      MYSQL_ROOT_PASSWORD: ${MYSQL_ROOT_PASSWORD}
 
     volumes:
       - mysql_data:/var/lib/mysql
